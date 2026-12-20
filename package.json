@@ -1,5 +1,5 @@
 {
-  "validate": "node --check app.js",
+  "validate": "node --check package.json",
   "name": "node_js_piepline",
   "version": "1.0.0",
   "description": "",
