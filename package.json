@@ -1,4 +1,5 @@
 {
+  "validate": "node --check app.js",
   "name": "node_js_piepline",
   "version": "1.0.0",
   "description": "",
